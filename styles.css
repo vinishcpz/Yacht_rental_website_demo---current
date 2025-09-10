@@ -6,6 +6,33 @@ body{
     overflow-x: hidden;
    
 }
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10%;
+  height: 60px;
+  background-color:   #00509f;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  
+}
+
+.navbar h2 {
+  color: white;
+}
+
+.navbar button {
+  background: black;
+  border: none;
+  width: 120px;
+  height: 40px;
+  color: aliceblue;
+  border-radius: 4px;
+}
+
+
 .carousel-container {
     height: 450px;
     margin: 0 auto;
